@@ -31,6 +31,10 @@ The Appointment Booking System is a web-based application designed to simplify t
 - `backend/` – Server-side functionality
 - `.gitignore` – Excludes unnecessary files from version control
 
+## Live Demo
+
+https://appointment-booking-demo-nu.vercel.app
+
 ## GitHub Repository
 
 https://github.com/Ananya-1609/Appointment-Booking--Demo
